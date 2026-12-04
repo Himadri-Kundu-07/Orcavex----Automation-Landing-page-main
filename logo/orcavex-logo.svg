@@ -1,0 +1,13 @@
+<svg width="500" height="500" viewBox="0 0 500 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="500" height="500" fill="#0d0e12"/>
+
+  <!-- dot 1: h-2 w-2 rounded-full bg-brand (full opacity) -->
+  <circle cx="155" cy="250" r="52" fill="#c8e645"/>
+
+  <!-- dot 2: h-3 w-1 rounded-full bg-brand/60 (tall narrow pill) -->
+  <rect x="226" y="172" width="34" height="156" rx="17" fill="#c8e645" fill-opacity="0.6"/>
+
+  <!-- dot 3: h-2 w-2 rounded-full bg-brand/40 -->
+  <circle cx="345" cy="250" r="52" fill="#c8e645" fill-opacity="0.4"/>
+</svg>
